@@ -1,4 +1,4 @@
-All assigned setup tasks have been completed, including By 1 pm (Before Lunch)
+All assigned setup tasks have been completed, by 1 pm (Before Lunch) including:
  -New Profile/User Creation,
  -New Working Mail ID for Promaxsys,
  -VS Code installation, 
