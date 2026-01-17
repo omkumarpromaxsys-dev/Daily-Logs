@@ -1,0 +1,7 @@
+All assigned setup tasks have been completed, including By 1 pm (Before Lunch)
+ -New Profile/User Creation,
+ -New Working Mail ID for Promaxsys,
+ -VS Code installation, 
+ -Python and PyTorch setup, 
+ -GitHub account creation,
+ -Jupyter Notebook configuration.
